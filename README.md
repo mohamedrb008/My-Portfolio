@@ -1,8 +1,8 @@
 # Mohamed Riadh — Portfolio
 
-A responsive personal portfolio website built from scratch with vanilla HTML, CSS, and JavaScript — no frameworks, no libraries. Showcases featured projects, core skills, and contact information with a clean, mobile-first design.
+A responsive personal portfolio website built from scratch with HTML, CSS, and JavaScript — no frameworks, no libraries. Showcases featured projects, core skills, and contact information with a clean, mobile-first design.
 
-**Live site:** [yourusername.github.io/portfolio](https://yourusername.github.io/portfolio) <!-- update once deployed -->
+**Live site:** https://mohamedrb008.github.io/My-Portfolio/
 
 ## Overview
 
@@ -35,16 +35,6 @@ This project was built as a hands-on exercise in responsive frontend development
 ├── prtf_pic.png    # Profile image
 ├── logo2.svg       # Project logo
 └── Untitled design (1).png   # Project logo
-```
-
-## Getting Started
-
-Clone the repo and open `index.html` in your browser — no build step or dependencies required.
-
-```bash
-git clone https://github.com/yourusername/portfolio.git
-cd portfolio
-open index.html   # or just double-click the file
 ```
 
 ## Deployment
