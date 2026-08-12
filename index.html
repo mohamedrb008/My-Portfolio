@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Boumezioud Mohamed Riadh</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"> <!--get icons-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <h2>Mohamed Riadh.</h2>
+        <h1>Welcome to</h1>
+        <button class="nav-toggle" id="navToggle">☰</button>
+        <nav id="navMenu">
+            <a href="#about" class="menu_bu">about</a>
+            <a href="#projects" class="menu_bu">projects</a>
+            <a href="#contact" class="menu_bu">contact</a>
+        </nav>
+    </header>
+    <main>
+        <img src="prtf_pic.png" alt="Mohamed's portfolio" class="prtf_photo">
+        <section class="introduction" id="about">
+            <p>I'm Mohamed Riadh, a Computer Science student at ESI (École Nationale Supérieure d'Informatique) in Algiers. I've built projects like Mezion Tech, a business reselling digital subscriptions, 5bach+, a study productivity app with a Pomodoro timer and AI coach, and a memory card flipping game using HTML, CSS, and JS. This portfolio is my latest project, built the same hands-on way — learning as I go.</p>
+            <div class="intro_buttons">
+                <a href="#projects" class="intro_bu">check my projects</a>
+                <a href="#contact" class="intro_bu" id="cntc">contact me</a>
+            </div>
+        </section>
+        <section id="num_prj">
+            <p class="stat_number">+3</p>
+            <p class="label">projects completed and delivered</p>
+        </section>
+        <section class="skills">
+            <p class="label" id="sk_label">discover</p>
+            <h2>My skills</h2>
+            <div class="sk_list">
+                <span class="sk_tag">HTML / CSS / JS</span>
+                <span class="sk_tag">Figma</span>
+                <span class="sk_tag">Canva</span>
+                <span class="sk_tag">AI tools</span>
+            </div>
+        </section>
+        <section class="projects" id="projects">
+            <p class="label">explore</p>
+            <h2>Featured projects</h2>
+            <div class="projects_table">
+                <article class="project_card">
+                    <h3>Mezion Tech</h3>
+                    <img id="Mezion_logo" src="logo2.svg" alt="Mezion tech logo">
+                    <p>A business reselling digital subscriptions — like ChatGPT Plus and Netflix — to customers in Algeria, run primarily through social media. It involves handling local payment methods, marketing design, and day-to-day customer communication.</p>
+                    <a href="https://instagram.com/mezion.tech" target="_blank" class="prj_lk"> <i class="fa-brands fa-instagram"></i> Instagram</a>
+                </article>
+                <article class="project_card">
+                    <h3>5bach+</h3>
+                    <img id="bach_logo" src="Untitled design (1).png" alt="5bach+ logo">
+                    <p>A study productivity app built with React Native and Expo, featuring a Pomodoro timer, an AI-powered study coach, and an isometric study room to make studying more engaging.</p>
+                    <a href="https://github.com/mohamedrb008/5BACH-plus.git" class="prj_lk"><i class="fa-brands fa-github"></i>View project</a>
+                </article>
+                <article class="project_card" id="memory_cards">
+                    <h3>Memory cards game</h3>
+                    <p>A simple flipping memory card game where you match pairs by testing your memory. Built from scratch with HTML, CSS, and JavaScript.</p>
+                    <a href="https://github.com/pahamdi-art/momory-card-game.git" class="prj_lk"><i class="fa-brands fa-github"></i>View project</a>
+                </article>
+            </div>
+        </section>
+    </main>
+    <footer class="contact" id="contact">
+        <h2>Let's work together</h2>
+        <div class="prof_cntc">
+            <a href="https://wa.me/213561864925" target="_blank" class="contact_lk" id="whatsapp"> <i class="fa-brands fa-whatsapp"></i>+213561864925</a>
+            <a href="mailto:pm_boumezioud@esi.dz" target="_blank" class="contact_lk" > <i class="fa-solid fa-envelope"></i>pm_boumezioud@esi.dz</a>
+        </div>
+        <div class="social_cntc">
+            <a href="https://instagram.com/mohamed_rb08" target="_blank" class="icon_btn" > <i class="fa-brands fa-instagram"></i></a> 
+            <a href="https://www.linkedin.com/in/boumezioud-mohamedriadh-7b738a3b2?utm" target="_blank" class="icon_btn" > <i class="fa-brands fa-linkedin"></i></a>
+            <a href="https://github.com/mohamedrb008" target="_blank" class="icon_btn"><i class="fa-brands fa-github"></i></a>
+        </div>
+        <p id="end_dis">Always open to new projects, collaborations, or a good conversation about tech.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
